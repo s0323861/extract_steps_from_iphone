@@ -1,4 +1,4 @@
-# 👣 Extract Steps from iPhone
+# 👣 iPhoneから歩数を抽出するツール
 
 iPhoneのヘルスケアに記録された過去の歩数を、日別に集計してCSVファイルへ書き出すための、シンプルなSwiftUIサンプルです。📱✨
 
